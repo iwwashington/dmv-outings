@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-10",
  "events": [
   {
    "id": "meadowlark-winter-walk-of-lights-2026",
    "title": "Meadowlark Winter Walk of Lights",
    "start": "2026-11-11",
    "end": "2027-01-03",
-   "time": "Nightly 5:30–10 p.m.",
+   "time": "Nightly 5–10 p.m. (last admission 9:30)",
    "venue": "Meadowlark Botanical Gardens (9750 Meadowlark Gardens Ct)",
    "area": "Vienna, VA",
-   "price": "$19 online; under 2 free",
+   "price": "December tickets online only; see ticketing for price. Under 2 free",
    "fit": [
     "family",
     "couples"
@@ -17,12 +17,12 @@
    "category": "Holiday",
    "why": "A paved half-mile garden loop through animated light displays and lakeside reflections, with s'mores fire pits along the way.",
    "urgency": "Decide this week",
-   "source": "https://www.novaparks.com/events/winter-walk-of-lights",
+   "source": "https://www.novaparks.com/events/winter-walk-of-lights/ticket-information",
    "image": "https://www.novaparks.com/sites/default/files/styles/max_2600x2600/public/2024-09/WWOL20231115_0041_NP_0.jpg?itok=7r6aBK2I",
    "added": "2026-10-29",
    "lat": 38.937,
    "lng": -77.283,
-   "verified": "2026-11-26"
+   "verified": "2026-12-09"
   },
   {
    "id": "downtown-dc-holiday-market-2026",
@@ -102,7 +102,7 @@
    "title": "Garden of Lights at Brookside Gardens",
    "start": "2026-11-20",
    "end": "2027-01-03",
-   "time": "Timed entry from 5 p.m. (closed Nov. 23–26)",
+   "time": "Timed entry from 5 p.m. (closed Nov. 23–26, Dec. 24, Dec. 25 and Jan. 1)",
    "venue": "Brookside Gardens (1800 Glenallan Ave)",
    "area": "Wheaton, MD",
    "price": "$13.99 Sun–Thu; $16.99 Fri–Sat; online only",
@@ -118,14 +118,14 @@
    "added": "2026-11-19",
    "lat": 39.059,
    "lng": -77.036,
-   "verified": "2026-11-26"
+   "verified": "2026-12-09"
   },
   {
    "id": "zoolights-at-the-smithsonians-national-zoo-2026",
    "title": "ZooLights at the Smithsonian's National Zoo",
    "start": "2026-11-20",
    "end": "2027-01-03",
-   "time": "5–9 p.m., select nights",
+   "time": "5–9 p.m., select nights (Sundays 5–8 p.m.)",
    "venue": "Smithsonian's National Zoo (3001 Connecticut Ave NW)",
    "area": "Woodley Park, DC",
    "price": "$10; under 2 free; parking $30, booked ahead",
@@ -141,14 +141,14 @@
    "added": "2026-11-05",
    "lat": 38.93,
    "lng": -77.05,
-   "verified": "2026-11-26"
+   "verified": "2026-12-09"
   },
   {
    "id": "christmas-village-in-baltimore-2026",
    "title": "Christmas Village in Baltimore",
    "start": "2026-11-21",
    "end": "2026-12-27",
-   "time": "Daily",
+   "time": "Sun–Thu noon–8 p.m.; Fri–Sat noon–9 p.m.; Dec. 24 noon–5 p.m. Closed Mon–Tue except Dec. 21–22, and Dec. 25",
    "venue": "West Shore Park, Inner Harbor (501 Light St)",
    "area": "Baltimore, MD",
    "price": "Free entry; some areas and rides ticketed",
@@ -165,7 +165,7 @@
    "added": "2026-11-19",
    "lat": 39.285,
    "lng": -76.613,
-   "verified": "2026-11-26"
+   "verified": "2026-12-09"
   },
   {
    "id": "usbg-seasons-greenings-2026",
@@ -214,29 +214,6 @@
    "verified": "2026-11-26"
   },
   {
-   "id": "takoma-park-flea-and-art-market-2026",
-   "title": "Takoma Park Flea and Art Market",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "time": "10 a.m.–4 p.m.",
-   "venue": "Seekers Church (276 Carroll St NW)",
-   "area": "Takoma, DC",
-   "price": "Free",
-   "fit": [
-    "family",
-    "solo"
-   ],
-   "category": "Market",
-   "why": "A Small Business Saturday edition of this monthly artisan and vintage market a short walk from the Takoma Metro.",
-   "urgency": "Safe to wait",
-   "source": "https://www.homesnotborders.org/artisan-markets/",
-   "image": "https://i0.wp.com/www.homesnotborders.org/wp-content/uploads/2026/11/atheeratmarket.jpg?ssl=1",
-   "added": "2026-11-26",
-   "lat": 38.975,
-   "lng": -77.018,
-   "verified": "2026-11-26"
-  },
-  {
    "id": "wonderplace-nmah",
    "title": "Wegmans Wonderplace",
    "start": "2026-11-26",
@@ -260,58 +237,11 @@
    "recur": "Wednesday to Sunday"
   },
   {
-   "id": "annapolis-grand-illumination-2026",
-   "title": "Annapolis Grand Illumination",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "time": "3–5:30 p.m.",
-   "venue": "Market Space, Historic Downtown",
-   "area": "Annapolis, MD",
-   "price": "Free",
-   "fit": [
-    "family",
-    "friends",
-    "couples"
-   ],
-   "why": "Live music, ornament making and Santa's arrival at the harborfront tree lighting. Wraps before bedtime.",
-   "urgency": "Safe to wait",
-   "source": "https://www.visitannapolis.org/events/holiday/",
-   "verified": "2026-11-26",
-   "added": "2026-11-26",
-   "lat": 38.977,
-   "lng": -76.487,
-   "image": "https://www.annapolis.gov/ImageRepository/Document?documentID=43283",
-   "category": "Holiday"
-  },
-  {
-   "id": "55th-annual-washington-monument-lighting-2026",
-   "title": "55th Annual Washington Monument Lighting",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "time": "5–8 p.m. (fireworks at 8 p.m.)",
-   "venue": "Mount Vernon Place (699 Washington Place)",
-   "area": "Baltimore, MD",
-   "price": "Free",
-   "fit": [
-    "couples",
-    "friends"
-   ],
-   "category": "Holiday",
-   "why": "Baltimore's holiday kickoff with brass and choir performances, food and cider vendors, and fireworks over the lit monument.",
-   "urgency": "Safe to wait",
-   "source": "https://mountvernonplace.org/monument-lighting/",
-   "image": "https://mountvernonplace.org/wp-content/uploads/2026/11/MVPC-Map-Monument-Lighting-2026.webp",
-   "added": "2026-11-26",
-   "lat": 39.298,
-   "lng": -76.616,
-   "verified": "2026-11-26"
-  },
-  {
    "id": "national-christmas-tree-and-pathway-of-peace-2026",
    "title": "National Christmas Tree & Pathway of Peace",
    "start": "2026-12-03",
-   "end": "2026-12-31",
-   "time": "Lighting Dec. 3; nightly display after",
+   "end": "2027-01-01",
+   "time": "Viewing 10 a.m.–10 p.m. Sun–Thu; 10 a.m.–11 p.m. Fri–Sat",
    "venue": "President's Park / The Ellipse (15th & E St NW)",
    "area": "Downtown DC",
    "price": "Free",
@@ -327,126 +257,7 @@
    "added": "2026-11-19",
    "lat": 38.894,
    "lng": -77.036,
-   "verified": "2026-11-26"
-  },
-  {
-   "id": "heurich-christmas-markt-2026",
-   "title": "Heurich House Christmas Markt",
-   "start": "2026-12-03",
-   "end": "2026-12-06",
-   "time": "Timed sessions",
-   "venue": "Heurich House Museum, Dupont Circle",
-   "area": "Dupont Circle, DC",
-   "price": "Ticketed",
-   "fit": [
-    "solo",
-    "friends",
-    "couples"
-   ],
-   "why": "Juried all-local maker market in a historic mansion garden, with Glühwein. Four days only.",
-   "urgency": "Book now",
-   "source": "https://heurichhouse.org/pages/christmas-markt",
-   "verified": "2026-11-26",
-   "added": "2026-11-19",
-   "lat": 38.909,
-   "lng": -77.044,
-   "image": "https://cdn.shopify.com/s/files/1/2136/9499/files/Untitled_design_11_e25ee056-e30e-47c9-adf9-b0ec38f7abbd.png?v=1674057979",
-   "category": "Market"
-  },
-  {
-   "id": "9th-annual-mount-rainier-holiday-craft-fair-2026",
-   "title": "9th Annual Mount Rainier Holiday Craft Fair",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "11 a.m.–4 p.m.",
-   "venue": "Joe's Movement Emporium (3309 Bunker Hill Rd)",
-   "area": "Mount Rainier, MD",
-   "price": "Free",
-   "fit": [
-    "family",
-    "friends",
-    "solo"
-   ],
-   "category": "Market",
-   "why": "An indoor Gateway Arts District craft fair with local makers and community performers.",
-   "urgency": "Safe to wait",
-   "source": "https://www.joesmovement.org/listofevents/2026/12/5/the-mount-rainier-holiday-craft-fair",
-   "image": "https://static1.squarespace.com/static/5bfdd1725b409ba7f0b1d367/5c0ee52a0ebbe8971b248dd8/6a7f6a41786e5523177460f4/1793646599241/MRCF+2026.png?format=1500w",
-   "added": "2026-11-26",
-   "lat": 38.939,
-   "lng": -76.964,
-   "verified": "2026-11-26"
-  },
-  {
-   "id": "alexandria-scottish-christmas-walk-parade-and-holiday-boat-parade-of-lights-2026",
-   "title": "Alexandria Scottish Christmas Walk Parade & Holiday Boat Parade of Lights",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "Walk 10:30 a.m.–12:30 p.m.; boat parade at dusk",
-   "venue": "Old Town Alexandria",
-   "area": "Alexandria, VA",
-   "price": "Free",
-   "fit": [
-    "family",
-    "friends"
-   ],
-   "category": "Holiday",
-   "why": "Bagpipers, tartan-clad clans and Scottish terriers parade through Old Town, followed by lighted boats on the Potomac at dusk.",
-   "urgency": "Safe to wait",
-   "source": "https://visitalexandria.com/holidays/scottish-walk/",
-   "image": "https://visitalexandria.com/wp-content/uploads/2022/11/Scottish-Christmas-Walk-Parade-CREDIT-Joy-Asico-for-Visit-Alexandria-730-2100x1397-893ae586-ce05-4963-b46f-cf45bb2565cd.jpg",
-   "added": "2026-11-19",
-   "lat": 38.805,
-   "lng": -77.044,
-   "verified": "2026-11-26"
-  },
-  {
-   "id": "the-wharf-holiday-boat-parade-and-party-2026",
-   "title": "The Wharf Holiday Boat Parade & Party",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "5–8:15 p.m. (boats about 7 p.m., fireworks after)",
-   "venue": "The Wharf / District Pier (760 Maine Ave SW)",
-   "area": "Southwest Waterfront, DC",
-   "price": "Free",
-   "fit": [
-    "couples",
-    "family",
-    "friends"
-   ],
-   "category": "Holiday",
-   "why": "Dozens of decorated boats cruise the Washington Channel, with live music, kids' crafts and a fireworks finale.",
-   "urgency": "Safe to wait",
-   "source": "https://www.wharfdc.com/boatparade/",
-   "image": "https://d2rpxk5ykr73gq.cloudfront.net/media/filer_public/c6/16/c6163b74-502e-4694-a33f-97d6f4441671/screenshot_2025-11-17_135753.png?width=1200",
-   "added": "2026-11-19",
-   "lat": 38.879,
-   "lng": -77.024,
-   "verified": "2026-11-26"
-  },
-  {
-   "id": "yalda-bazar-2026",
-   "title": "Yalda Bazar: Winter Solstice",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "Noon–4 p.m.",
-   "venue": "Brookland Arts Walk",
-   "area": "Brookland, DC",
-   "price": "Free",
-   "fit": [
-    "family",
-    "solo",
-    "friends"
-   ],
-   "why": "30-plus food and art vendors, a DJ and kids' activities on a paved promenade.",
-   "urgency": "Safe to wait",
-   "source": "https://www.brooklandartswalk.com/calendar",
-   "verified": "2026-11-26",
-   "added": "2026-11-19",
-   "lat": 38.933,
-   "lng": -76.994,
-   "image": "https://images.squarespace-cdn.com/content/v1/60a68a032bf0061633f9a13f/1791981192796-KEWHS7OEMF9ON14CT8DH/PC130126_Original.jpg",
-   "category": "Market"
+   "verified": "2026-12-09"
   },
   {
    "id": "44th-annual-eastport-yacht-club-lights-parade-2026",
@@ -684,28 +495,6 @@
    "verified": "2026-11-27"
   },
   {
-   "id": "emily-dickinson-birthday-tribute-folger-2026",
-   "title": "Emily Dickinson Birthday Tribute with Rebecca Lehmann",
-   "start": "2026-12-08",
-   "time": "7:30 p.m.",
-   "venue": "Folger Shakespeare Library (201 East Capitol St SE)",
-   "area": "Capitol Hill, DC",
-   "price": "$20",
-   "fit": [
-    "solo",
-    "couples"
-   ],
-   "category": "Arts",
-   "why": "An hour-long poetry evening at the Folger honoring Dickinson's birthday, led by poet Rebecca Lehmann.",
-   "urgency": "Book now",
-   "source": "https://www.folger.edu/whats-on/the-2027-emily-dickinson-birthday-tribute-rebecca-lehmann/",
-   "image": "https://images.folger.edu/uploads/2026/07/26-27-Dickinson-Lehmann_1920-x-1080.jpg?fit=1024%2C1024",
-   "added": "2026-11-27",
-   "lat": 38.889,
-   "lng": -77.003,
-   "verified": "2026-11-27"
-  },
-  {
    "id": "daniil-trifonov-strathmore-2026",
    "title": "Daniil Trifonov, piano",
    "start": "2026-12-10",
@@ -734,7 +523,7 @@
    "time": "7:30 or 10:15 p.m.",
    "venue": "DC Improv (1140 Connecticut Ave NW)",
    "area": "Dupont Circle, DC",
-   "price": "$35 to $45 early show; $75 to $85 countdown show",
+   "price": "$40–$80 general admission; $50.50–$90.50 reserved seating (includes service charges)",
    "fit": [
     "couples",
     "friends"
@@ -742,12 +531,12 @@
    "category": "Theater",
    "why": "Stand-up to ring in 2027. The 10:15 show ends with a champagne toast at midnight. 18 and over.",
    "urgency": "Book now",
-   "source": "https://dcimprov-com.seatengine.com/events",
+   "source": "https://dcimprov.com/shows/main-showroom/nye-main",
    "image": "",
    "added": "2026-11-27",
    "lat": 38.905,
    "lng": -77.041,
-   "verified": "2026-11-27"
+   "verified": "2026-12-09"
   },
   {
    "id": "axelrod-string-quartet-smithsonian-2027",
@@ -885,51 +674,6 @@
    "verified": "2026-11-27"
   },
   {
-   "id": "wordplay-wednesday-holiday-planet-word-2026",
-   "title": "Wordplay Wednesday: Holiday Edition",
-   "start": "2026-12-02",
-   "time": "5 to 8 p.m.",
-   "venue": "Planet Word (925 13th St NW)",
-   "area": "Downtown DC",
-   "price": "Pay what you can, $5 to $25",
-   "fit": [
-    "friends",
-    "couples",
-    "solo"
-   ],
-   "category": "Museum",
-   "why": "After-hours word games and holiday fun at the language museum, with the galleries open in the evening.",
-   "urgency": "Book now",
-   "source": "https://planetwordmuseum.org/events/wordplay-wednesday-holiday-edition-3/",
-   "image": "",
-   "added": "2026-11-27",
-   "lat": 38.902,
-   "lng": -77.03,
-   "verified": "2026-11-27"
-  },
-  {
-   "id": "old-town-gingerbread-decorating-2026",
-   "title": "Gingerbread Decorating at Gadsby's Tavern",
-   "start": "2026-12-06",
-   "time": "Noon to 5 p.m.",
-   "venue": "Gadsby's Tavern Museum (134 N. Royal St)",
-   "area": "Alexandria, VA",
-   "price": "$25 per kit",
-   "fit": [
-    "family",
-    "friends"
-   ],
-   "category": "Holiday",
-   "why": "Decorate a gingerbread house inside an 18th-century tavern in Old Town.",
-   "urgency": "Book now",
-   "source": "https://apps.alexandriava.gov/Calendar/Detail.aspx?si=63485",
-   "image": "",
-   "added": "2026-11-27",
-   "lat": 38.806,
-   "lng": -77.044,
-   "verified": "2026-11-27"
-  },
-  {
    "id": "a-very-improv-holiday-wit-2026",
    "title": "A Very Improv Holiday",
    "start": "2026-12-04",
@@ -951,29 +695,6 @@
    "added": "2026-11-27",
    "lat": 38.91,
    "lng": -77.032,
-   "verified": "2026-11-27"
-  },
-  {
-   "id": "behind-the-science-nmnh-2026",
-   "title": "Behind the Science After Hours",
-   "start": "2026-12-08",
-   "time": "6:30 to 8:15 p.m.",
-   "venue": "National Museum of Natural History",
-   "area": "National Mall",
-   "price": "Free, registration required",
-   "fit": [
-    "solo",
-    "friends",
-    "couples"
-   ],
-   "category": "Museum",
-   "why": "An evening talk at Natural History with a museum scientist on their research. Speaker not yet announced.",
-   "urgency": "Decide this week",
-   "source": "https://naturalhistory.si.edu/events/behind-science-december",
-   "image": "",
-   "added": "2026-11-27",
-   "lat": 38.891,
-   "lng": -77.026,
    "verified": "2026-11-27"
   },
   {
@@ -1413,6 +1134,92 @@
    "verified": "2026-11-27",
    "ongoing": true,
    "recur": "Year-round"
+  },
+  {
+   "id": "downtowndc-holiday-market-f-street-2026",
+   "title": "DowntownDC Holiday Market on F Street",
+   "start": "2026-11-13",
+   "end": "2026-12-23",
+   "time": "Mon–Thu noon–8 p.m.; Fri–Sat 11 a.m.–9 p.m.; Sun 11 a.m.–8 p.m.",
+   "venue": "F Street NW between 7th and 9th Streets",
+   "area": "Downtown DC",
+   "price": "Free",
+   "fit": [
+    "solo",
+    "couples",
+    "friends"
+   ],
+   "category": "Market",
+   "why": "A free holiday market on F Street NW, separate from the Dupont Circle Downtown DC Holiday Market.",
+   "urgency": "Safe to wait",
+   "source": "https://www.downtowndc.org/holiday-market/",
+   "image": "",
+   "added": "2026-12-10",
+   "verified": "2026-12-09"
+  },
+  {
+   "id": "frosted-at-franklin-park-2026",
+   "title": "Frosted at Franklin Park",
+   "start": "2026-11-13",
+   "end": "2027-01-09",
+   "time": "",
+   "venue": "Franklin Park",
+   "area": "Downtown DC",
+   "price": "Free",
+   "fit": [
+    "family",
+    "couples"
+   ],
+   "category": "Holiday",
+   "why": "A free light installation in Franklin Park.",
+   "urgency": "Safe to wait",
+   "source": "https://www.downtowndc.org/events/frosted-at-franklin-park-2026/",
+   "image": "",
+   "added": "2026-12-10",
+   "verified": "2026-12-09"
+  },
+  {
+   "id": "washington-ballet-nutcracker-warner-theatre-2026",
+   "title": "The Washington Ballet's The Nutcracker",
+   "start": "2026-11-28",
+   "end": "2026-12-27",
+   "time": "",
+   "venue": "Warner Theatre",
+   "area": "Downtown DC",
+   "price": "Tickets on the Washington Ballet’s site",
+   "fit": [
+    "family",
+    "couples",
+    "friends"
+   ],
+   "category": "Theater",
+   "why": "The Washington Ballet’s holiday production of The Nutcracker at the Warner Theatre.",
+   "urgency": "Safe to wait",
+   "source": "https://www.washingtonballet.org/events/the-nutcracker-2026/",
+   "image": "",
+   "added": "2026-12-10",
+   "verified": "2026-12-09"
+  },
+  {
+   "id": "takoma-park-vintage-and-art-market-dec-19-2026",
+   "title": "Takoma Park Vintage & Art Market",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time": "10 a.m.–4 p.m.",
+   "venue": "Seekers Church (276 Carroll St NW)",
+   "area": "Takoma, DC",
+   "price": "Free",
+   "fit": [
+    "family",
+    "solo"
+   ],
+   "category": "Market",
+   "why": "A monthly artisan and vintage market a short walk from the Takoma Metro.",
+   "urgency": "Safe to wait",
+   "source": "https://mainstreettakoma.org/event/takoma-park-holiday-art-craft-market-2/",
+   "image": "",
+   "added": "2026-12-10",
+   "verified": "2026-12-09"
   }
  ]
 }
