@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-17",
  "events": [
   {
    "id": "meadowlark-winter-walk-of-lights-2026",
@@ -9,7 +9,7 @@
    "time": "Nightly 5–10 p.m. (last admission 9:30)",
    "venue": "Meadowlark Botanical Gardens (9750 Meadowlark Gardens Ct)",
    "area": "Vienna, VA",
-   "price": "December tickets online only; see ticketing for price. Under 2 free",
+   "price": "Dec. 4–31: $23 online only; Jan. 1–3: $19 online, $24 at the door; plus tax and fees. Under 2 free",
    "fit": [
     "family",
     "couples"
@@ -22,7 +22,7 @@
    "added": "2026-10-29",
    "lat": 38.937,
    "lng": -77.283,
-   "verified": "2026-12-09"
+   "verified": "2026-12-16"
   },
   {
    "id": "downtown-dc-holiday-market-2026",
@@ -77,7 +77,7 @@
    "id": "takoma-park-farmers-market-2026",
    "title": "Takoma Park Farmers Market",
    "start": "2026-11-15",
-   "time": "9 a.m.–1 p.m.",
+   "time": "Sundays, 9 a.m.–1 p.m.",
    "venue": "Laurel Ave",
    "area": "Takoma Park, MD",
    "price": "Free",
@@ -93,7 +93,7 @@
    "added": "2026-11-12",
    "lat": 38.977,
    "lng": -77.012,
-   "verified": "2026-11-26",
+   "verified": "2026-12-16",
    "ongoing": true,
    "recur": "Sundays, year-round"
   },
@@ -125,7 +125,7 @@
    "title": "ZooLights at the Smithsonian's National Zoo",
    "start": "2026-11-20",
    "end": "2027-01-03",
-   "time": "5–9 p.m., select nights (Sundays 5–8 p.m.)",
+   "time": "Remaining dates: Dec. 18–23, Dec. 26–30 and Jan. 2–3. 5–9 p.m. Mon–Sat, 5–8 p.m. Sundays, on those dates only (select nights)",
    "venue": "Smithsonian's National Zoo (3001 Connecticut Ave NW)",
    "area": "Woodley Park, DC",
    "price": "$10; under 2 free; parking $30, booked ahead",
@@ -141,7 +141,7 @@
    "added": "2026-11-05",
    "lat": 38.93,
    "lng": -77.05,
-   "verified": "2026-12-09"
+   "verified": "2026-12-17"
   },
   {
    "id": "christmas-village-in-baltimore-2026",
@@ -374,10 +374,10 @@
    "source": "https://www.nga.gov/press/ice-rink-2026",
    "lat": 38.8913,
    "lng": -77.023,
-   "time": "",
+   "time": "Sun–Thu 11 a.m.–9 p.m.; Fri–Sat 11 a.m.–11 p.m.; weather permitting",
    "image": "",
    "added": "2026-11-27",
-   "verified": "2026-11-27"
+   "verified": "2026-12-16"
   },
   {
    "id": "christmas-illuminations-mount-vernon-2026",
@@ -467,9 +467,9 @@
    "image": "https://www.capitalonearena.com/assets/img/MonsterJam-2027-Web-590x380-e0340c708b.jpg",
    "lat": 38.8981,
    "lng": -77.0209,
-   "time": "",
+   "time": "Sat. Jan. 30 at 1 and 7 p.m.; Sun. Jan. 31 at 1 p.m.",
    "added": "2026-11-27",
-   "verified": "2026-11-27"
+   "verified": "2026-12-16"
   },
   {
    "id": "hanukkah-spectacular-woolly-2026",
@@ -492,28 +492,6 @@
    "added": "2026-11-27",
    "lat": 38.895,
    "lng": -77.022,
-   "verified": "2026-11-27"
-  },
-  {
-   "id": "daniil-trifonov-strathmore-2026",
-   "title": "Daniil Trifonov, piano",
-   "start": "2026-12-10",
-   "time": "7:30 p.m.",
-   "venue": "Music Center at Strathmore (5301 Tuckerman Ln)",
-   "area": "Bethesda, MD",
-   "price": "Tickets on Washington Performing Arts' site",
-   "fit": [
-    "couples",
-    "solo"
-   ],
-   "category": "Music",
-   "why": "One of the world's top pianists in a recital of Handel, Schubert and Latin American composers.",
-   "urgency": "Book now",
-   "source": "https://www.washingtonperformingarts.org/event/daniil-trifonov-26/",
-   "image": "https://www.washingtonperformingarts.org/wp-content/uploads/2026/05/26-12-10_Trifonov_01.jpg",
-   "added": "2026-11-27",
-   "lat": 39.031,
-   "lng": -77.105,
    "verified": "2026-11-27"
   },
   {
@@ -545,7 +523,7 @@
    "time": "7:30 to 9:30 p.m.",
    "venue": "National Museum of American History, Taubman Hall of Music",
    "area": "National Mall",
-   "price": "$36 ($32 Smithsonian Associates members)",
+   "price": "$36 ($32 Smithsonian Associates members); sold out, waitlist for the Jan. 23 performance",
    "fit": [
     "couples",
     "solo"
@@ -558,7 +536,7 @@
    "added": "2026-11-27",
    "lat": 38.891,
    "lng": -77.03,
-   "verified": "2026-11-27"
+   "verified": "2026-12-16"
   },
   {
    "id": "hayato-sumino-strathmore-2027",
@@ -698,74 +676,6 @@
    "verified": "2026-11-27"
   },
   {
-   "id": "winter-waterfowl-nature-forward-2026",
-   "title": "On the Prowl for Winter Waterfowl",
-   "start": "2026-12-10",
-   "end": "2026-12-13",
-   "time": "Talk Dec 10, 7 p.m.; field trip Dec 13, 8:30 a.m.",
-   "venue": "Woodend Nature Sanctuary (talk); Gunner's Lake, Germantown (field trip)",
-   "area": "Chevy Chase, MD",
-   "price": "$20 to $28 talk only; $49 to $69 with field trip",
-   "fit": [
-    "solo",
-    "couples",
-    "friends"
-   ],
-   "category": "Outdoors",
-   "why": "Learn to spot winter ducks at an evening talk, then try it on a guided morning walk at a lake.",
-   "urgency": "Book now",
-   "source": "https://natureforward.org/wp-content/uploads/2026/08/2026-NFQ-AUTUMN-for-web.pdf",
-   "image": "",
-   "added": "2026-11-27",
-   "lat": 38.996,
-   "lng": -77.065,
-   "verified": "2026-11-27"
-  },
-  {
-   "id": "woodlawn-kids-holiday-needlework-2026",
-   "title": "Kids Holiday Needlework at Woodlawn",
-   "start": "2026-12-12",
-   "time": "10 a.m. to noon or 1 to 3 p.m.",
-   "venue": "Woodlawn (9000 Richmond Hwy)",
-   "area": "Alexandria, VA",
-   "price": "$15",
-   "fit": [
-    "family"
-   ],
-   "category": "Kids",
-   "why": "A hands-on holiday stitching class for kids 8 and up in a historic house near Mount Vernon.",
-   "urgency": "Book now",
-   "source": "https://www.woodlawnpopeleighey.org/upcomingevents/2026/12/12/n2do2ntwyo8p67u6gujsmi7dhiy2lz",
-   "image": "",
-   "added": "2026-11-27",
-   "lat": 38.719,
-   "lng": -77.134,
-   "verified": "2026-11-27"
-  },
-  {
-   "id": "colonial-handbell-ringers-lyceum-2026",
-   "title": "Colonial Handbell Ringers",
-   "start": "2026-12-13",
-   "time": "2 and 4 p.m.",
-   "venue": "The Lyceum (201 S. Washington St)",
-   "area": "Alexandria, VA",
-   "price": "Free",
-   "fit": [
-    "family",
-    "couples",
-    "solo"
-   ],
-   "category": "Holiday",
-   "why": "A short free handbell concert in Old Town's historic Lyceum.",
-   "urgency": "Safe to wait",
-   "source": "https://apps.alexandriava.gov/Calendar/Detail.aspx?si=63613",
-   "image": "",
-   "added": "2026-11-27",
-   "lat": 38.803,
-   "lng": -77.047,
-   "verified": "2026-11-27"
-  },
-  {
    "id": "glenstone",
    "title": "Glenstone",
    "start": "2026-11-27",
@@ -794,7 +704,7 @@
    "id": "us-national-arboretum",
    "title": "U.S. National Arboretum",
    "start": "2026-11-27",
-   "time": "Daily, 8 a.m. to 5 p.m.",
+   "time": "Daily, 8 a.m. to 5 p.m.; closed Dec. 25",
    "venue": "U.S. National Arboretum (3501 New York Ave NE)",
    "area": "Northeast DC",
    "price": "Free",
@@ -811,7 +721,7 @@
    "added": "2026-11-27",
    "lat": 38.912,
    "lng": -76.966,
-   "verified": "2026-11-27",
+   "verified": "2026-12-16",
    "ongoing": true,
    "recur": "Year-round"
   },
@@ -869,7 +779,7 @@
    "id": "library-of-congress-jefferson-building",
    "title": "Library of Congress, Thomas Jefferson Building",
    "start": "2026-11-27",
-   "time": "Tuesday to Saturday, 10 a.m. to 5 p.m.",
+   "time": "Tuesday to Saturday, 10 a.m. to 5 p.m.; Thursday until 8 p.m.",
    "venue": "Thomas Jefferson Building (10 First St SE)",
    "area": "Capitol Hill, DC",
    "price": "Free; timed entry passes",
@@ -886,7 +796,7 @@
    "added": "2026-11-27",
    "lat": 38.889,
    "lng": -77.005,
-   "verified": "2026-11-27",
+   "verified": "2026-12-16",
    "ongoing": true,
    "recur": "Year-round"
   },
@@ -968,10 +878,10 @@
    "id": "phillips-collection",
    "title": "The Phillips Collection",
    "start": "2026-11-27",
-   "time": "Tuesday to Sunday, 10 a.m. to 5 p.m.",
+   "time": "Tuesday to Sunday, 10 a.m. to 5 p.m.; closed Dec. 24, Dec. 25 and Jan. 1",
    "venue": "The Phillips Collection (1600 21st St NW)",
    "area": "Dupont Circle, DC",
-   "price": "$20 adults; free on Third Thursdays",
+   "price": "$20 adults; free on Third Thursdays, 5–8 p.m.",
    "fit": [
     "couples",
     "solo",
@@ -985,7 +895,7 @@
    "added": "2026-11-27",
    "lat": 38.911,
    "lng": -77.047,
-   "verified": "2026-11-27",
+   "verified": "2026-12-16",
    "ongoing": true,
    "recur": "Year-round"
   },
@@ -1220,6 +1130,284 @@
    "image": "",
    "added": "2026-12-10",
    "verified": "2026-12-09"
+  },
+  {
+   "id": "great-hall-roller-rink-nbm-2026",
+   "title": "Great Hall Roller Rink",
+   "start": "2026-12-17",
+   "end": "2027-01-10",
+   "time": "",
+   "venue": "National Building Museum (401 F St NW)",
+   "area": "Downtown DC",
+   "price": "$15 adults; $12 youth and seniors; skate rental $5",
+   "fit": [
+    "family",
+    "couples",
+    "friends"
+   ],
+   "category": "Holiday",
+   "why": "Roller skating beneath the columns of the National Building Museum’s historic Great Hall. Each ticket includes a 45-minute skate session and access to the museum’s exhibitions.",
+   "urgency": "Safe to wait",
+   "source": "https://nbm.org/great-hall-roller-rink/",
+   "image": "",
+   "added": "2026-12-17",
+   "verified": "2026-12-16"
+  },
+  {
+   "id": "noon-years-eve-bash-nbm-2026",
+   "title": "Noon Year's Eve Bash",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "10 a.m.–1 p.m.",
+   "venue": "National Building Museum (401 F St NW)",
+   "area": "Downtown DC",
+   "price": "$5–$15",
+   "fit": [
+    "family"
+   ],
+   "category": "Kids",
+   "why": "A family-friendly New Year’s Eve celebration with roller skating, activity stations, storytime and a countdown to noon with an apple juice toast.",
+   "urgency": "Safe to wait",
+   "source": "https://www.downtowndc.org/events/noon-years-eve-bash/",
+   "image": "",
+   "added": "2026-12-17",
+   "verified": "2026-12-16"
+  },
+  {
+   "id": "takoma-park-holiday-art-craft-market-dec-18-2026",
+   "title": "Takoma Park Holiday Art/Craft Market",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "time": "5–9 p.m.",
+   "venue": "Seekers Church (276 Carroll St NW)",
+   "area": "Takoma, DC",
+   "price": "Free",
+   "fit": [
+    "friends",
+    "couples",
+    "family"
+   ],
+   "category": "Market",
+   "why": "An evening holiday market of art and craft vendors at Seekers Church in Takoma.",
+   "urgency": "Safe to wait",
+   "source": "https://mainstreettakoma.org/event/takoma-park-holiday-art-craft-market/",
+   "image": "",
+   "added": "2026-12-17",
+   "verified": "2026-12-16"
+  },
+  {
+   "id": "gala-three-kings-day-2027",
+   "title": "Three Kings Day Celebration at GALA Hispanic Theatre",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "time": "Outdoor procession 1:30 p.m.; show 2 p.m.",
+   "venue": "GALA Hispanic Theatre (3333 14th St NW)",
+   "area": "Columbia Heights, DC",
+   "price": "Free; free tickets at the box office 12:45–1:30 p.m.; up to four tickets per family, one adult per three children",
+   "fit": [
+    "family"
+   ],
+   "category": "Festival",
+   "why": "GALA’s annual Three Kings Day celebration, with a street parade with the Kings and live animals, the story of the Magi, local music and dance, and a free gift for every child.",
+   "urgency": "Safe to wait",
+   "source": "https://www.galatheatre.org/post/fiesta-de-los-reyes-magos-1?lang=es",
+   "image": "",
+   "added": "2026-12-17",
+   "verified": "2026-12-16"
+  },
+  {
+   "id": "juneberry-holiday-market-walter-reed-2026",
+   "title": "Juneberry Holiday Market",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "time": "11 a.m.–5 p.m.",
+   "venue": "Juneberry Garage, The Parks at Walter Reed (6810 Cameron Dr NW)",
+   "area": "Walter Reed, NW DC",
+   "price": "Free",
+   "fit": [
+    "family",
+    "friends",
+    "couples"
+   ],
+   "category": "Market",
+   "why": "Two days of local vendors at Juneberry in the Parks at Walter Reed, with hot cider, cocoa and Glühwein. Open to the public and family friendly.",
+   "urgency": "Safe to wait",
+   "source": "https://theparksdc.com/event/juneberry-holiday-market/",
+   "image": "",
+   "added": "2026-12-17",
+   "verified": "2026-12-17"
+  },
+  {
+   "id": "procrastinators-holiday-market-2026",
+   "title": "Procrastinator's Holiday Market",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time": "10 a.m.–3 p.m.",
+   "venue": "Kraken Kourts (514 Rhode Island Ave NE)",
+   "area": "Edgewood, NE DC",
+   "price": "Free admission",
+   "fit": [
+    "family",
+    "friends"
+   ],
+   "category": "Market",
+   "why": "The 12th annual pop-up market for last-minute shoppers, with local artisans and food trucks, part of the It’s a Wonderful Ward celebration in Ward 5.",
+   "urgency": "Safe to wait",
+   "source": "https://www.procrastinatorsmarket.com/",
+   "image": "",
+   "added": "2026-12-17",
+   "verified": "2026-12-17"
+  },
+  {
+   "id": "gbiv-winter-solstice-community-celebration-2026",
+   "title": "GBIV Winter Solstice Community Celebration",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time": "2–5 p.m.",
+   "venue": "Heritage Hall, Catholic University (620 Michigan Ave NE)",
+   "area": "Brookland, NE DC",
+   "price": "Free registration on Eventbrite",
+   "fit": [
+    "family",
+    "friends"
+   ],
+   "category": "Festival",
+   "why": "Greater Brookland Intergenerational Village’s all-ages winter solstice gathering, with refreshments, activities and entertainment for neighbors across Ward 5.",
+   "urgency": "Safe to wait",
+   "source": "https://www.eventbrite.com/e/gbiv-winter-solstice-community-celebration-tickets-2004089483594",
+   "image": "",
+   "added": "2026-12-17",
+   "verified": "2026-12-17"
+  },
+  {
+   "id": "holidays-at-the-lewis-2026",
+   "title": "Holidays @ The Lewis",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time": "Noon–4 p.m. (final activity runs to 4:30 p.m.)",
+   "venue": "Reginald F. Lewis Museum (830 E. Pratt St)",
+   "area": "Baltimore, MD",
+   "price": "$12–$15 (museum admission)",
+   "fit": [
+    "family"
+   ],
+   "category": "Museum",
+   "why": "A holiday celebration of Christmas, Hanukkah and Kwanzaa with live music, dance performances, family crafts, photos with Black Santa and Mrs. Claus, and a Kwanzaa artist talk.",
+   "urgency": "Safe to wait",
+   "source": "https://www.lewismuseum.org/event/holidays-at-the-lewis/",
+   "image": "",
+   "added": "2026-12-17",
+   "verified": "2026-12-17"
+  },
+  {
+   "id": "first-day-hike-and-campfire-locust-grove-2027",
+   "title": "First Day Hike and Campfire",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "time": "10 a.m.–noon",
+   "venue": "Locust Grove Nature Center (7777 Democracy Blvd)",
+   "area": "Bethesda, MD",
+   "price": "$7; all attendees must register",
+   "fit": [
+    "family",
+    "friends"
+   ],
+   "category": "Outdoors",
+   "why": "A New Year’s Day hike at Locust Grove Nature Center, ending with a campfire and marshmallow roasting. Hikes are on natural surface trails; steepness varies and some trails are accessible only by stairs.",
+   "urgency": "Safe to wait",
+   "source": "https://montgomeryparks.org/events/campfire-programs-first-day-hike-and-campfire/",
+   "image": "",
+   "added": "2026-12-17",
+   "verified": "2026-12-17"
+  },
+  {
+   "id": "harmonia-rosales-war-of-the-gods-bma-2027",
+   "title": "Harmonia Rosales: War of the Gods",
+   "start": "2027-01-09",
+   "end": "2027-07-03",
+   "time": "",
+   "venue": "Baltimore Museum of Art (10 Art Museum Dr)",
+   "area": "Baltimore, MD",
+   "price": "See the museum page for admission",
+   "fit": [
+    "couples",
+    "solo",
+    "friends"
+   ],
+   "category": "Museum",
+   "why": "Ten paintings by Harmonia Rosales that blend African diasporic perspectives with Renaissance and Baroque traditions, shown alongside European masterworks in the BMA’s European Art galleries.",
+   "urgency": "Safe to wait",
+   "source": "https://artbma.org/exhibition/harmonia-rosales-war-of-the-gods/",
+   "image": "",
+   "added": "2026-12-17",
+   "verified": "2026-12-17"
+  },
+  {
+   "id": "mlk-holiday-dc-peace-walk-parade-2027",
+   "title": "22nd Annual MLK Holiday DC Peace Walk & Parade",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "time": "9:30 a.m.–2 p.m.",
+   "venue": "Firth Sterling Ave and Sumner Rd SE to MLK Ave",
+   "area": "Anacostia, SE DC",
+   "price": "Open to the public; no fee listed",
+   "fit": [
+    "family",
+    "friends",
+    "solo"
+   ],
+   "category": "Festival",
+   "why": "Anacostia’s annual peace walk and parade honoring Dr. Martin Luther King Jr., this year with the theme “Let FREEDOM RING LOUDER Than Ever.”",
+   "urgency": "Safe to wait",
+   "source": "https://mlkholidaydc.org/events/22nd-annual-mlk-holiday-dc-peace-walk-parade/",
+   "image": "",
+   "added": "2026-12-17",
+   "verified": "2026-12-17"
+  },
+  {
+   "id": "winter-restaurant-week-dmv-2027",
+   "title": "Metropolitan Washington Winter Restaurant Week",
+   "start": "2027-01-18",
+   "end": "2027-01-24",
+   "time": "",
+   "venue": "Participating restaurants across DC, Maryland and Virginia",
+   "area": "DC, MD, VA",
+   "price": "3-course menus: brunch and lunch $25 or $35; dinner $40, $55 or $65",
+   "fit": [
+    "couples",
+    "friends",
+    "solo"
+   ],
+   "category": "Festival",
+   "why": "A week of three-course brunch, lunch and dinner menus at restaurants across the region, marking the event’s 25th year.",
+   "urgency": "Safe to wait",
+   "source": "https://rwdmv.com/",
+   "image": "",
+   "added": "2026-12-17",
+   "verified": "2026-12-17"
+  },
+  {
+   "id": "patuxent-research-refuge-south-tract",
+   "title": "Patuxent Research Refuge, South Tract",
+   "start": "2026-12-17",
+   "time": "South Tract grounds: sunrise to sunset daily (Tuesdays close at 4 p.m.; closed federal holidays). Visitor Center: Wed–Sat 10 a.m.–4 p.m.",
+   "venue": "Patuxent Research Refuge, South Tract (10901 Scarlet Tanager Loop)",
+   "area": "Laurel, MD",
+   "price": "Free",
+   "fit": [
+    "family",
+    "solo",
+    "couples"
+   ],
+   "category": "Outdoors",
+   "why": "Five miles of walking trails, two scenic lakes and the National Wildlife Visitor Center, with exhibits and family-friendly hiking trails.",
+   "urgency": "Safe to wait",
+   "source": "https://www.fws.gov/locations/patuxent-research-refuge",
+   "image": "",
+   "ongoing": true,
+   "recur": "Year-round",
+   "added": "2026-12-17",
+   "verified": "2026-12-17"
   }
  ]
 }

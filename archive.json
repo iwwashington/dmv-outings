@@ -808,6 +808,104 @@
    "verified": "2026-11-27",
    "removed": "2026-12-10",
    "reason": "Listed date passed"
+  },
+  {
+   "id": "winter-waterfowl-nature-forward-2026",
+   "title": "On the Prowl for Winter Waterfowl",
+   "start": "2026-12-10",
+   "end": "2026-12-13",
+   "time": "Talk Dec 10, 7 p.m.; field trip Dec 13, 8:30 a.m.",
+   "venue": "Woodend Nature Sanctuary (talk); Gunner's Lake, Germantown (field trip)",
+   "area": "Chevy Chase, MD",
+   "price": "$20 to $28 talk only; $49 to $69 with field trip",
+   "fit": [
+    "solo",
+    "couples",
+    "friends"
+   ],
+   "category": "Outdoors",
+   "why": "Learn to spot winter ducks at an evening talk, then try it on a guided morning walk at a lake.",
+   "urgency": "Book now",
+   "source": "https://natureforward.org/wp-content/uploads/2026/08/2026-NFQ-AUTUMN-for-web.pdf",
+   "image": "",
+   "added": "2026-11-27",
+   "lat": 38.996,
+   "lng": -77.065,
+   "verified": "2026-11-27",
+   "removed": "2026-12-17",
+   "reason": "Event passed"
+  },
+  {
+   "id": "woodlawn-kids-holiday-needlework-2026",
+   "title": "Kids Holiday Needlework at Woodlawn",
+   "start": "2026-12-12",
+   "time": "10 a.m. to noon or 1 to 3 p.m.",
+   "venue": "Woodlawn (9000 Richmond Hwy)",
+   "area": "Alexandria, VA",
+   "price": "$15",
+   "fit": [
+    "family"
+   ],
+   "category": "Kids",
+   "why": "A hands-on holiday stitching class for kids 8 and up in a historic house near Mount Vernon.",
+   "urgency": "Book now",
+   "source": "https://www.woodlawnpopeleighey.org/upcomingevents/2026/12/12/n2do2ntwyo8p67u6gujsmi7dhiy2lz",
+   "image": "",
+   "added": "2026-11-27",
+   "lat": 38.719,
+   "lng": -77.134,
+   "verified": "2026-11-27",
+   "removed": "2026-12-17",
+   "reason": "Event passed"
+  },
+  {
+   "id": "colonial-handbell-ringers-lyceum-2026",
+   "title": "Colonial Handbell Ringers",
+   "start": "2026-12-13",
+   "time": "2 and 4 p.m.",
+   "venue": "The Lyceum (201 S. Washington St)",
+   "area": "Alexandria, VA",
+   "price": "Free",
+   "fit": [
+    "family",
+    "couples",
+    "solo"
+   ],
+   "category": "Holiday",
+   "why": "A short free handbell concert in Old Town's historic Lyceum.",
+   "urgency": "Safe to wait",
+   "source": "https://apps.alexandriava.gov/Calendar/Detail.aspx?si=63613",
+   "image": "",
+   "added": "2026-11-27",
+   "lat": 38.803,
+   "lng": -77.047,
+   "verified": "2026-11-27",
+   "removed": "2026-12-17",
+   "reason": "Event passed"
+  },
+  {
+   "id": "daniil-trifonov-strathmore-2026",
+   "title": "Daniil Trifonov, piano",
+   "start": "2026-12-10",
+   "time": "7:30 p.m.",
+   "venue": "Music Center at Strathmore (5301 Tuckerman Ln)",
+   "area": "Bethesda, MD",
+   "price": "Tickets on Washington Performing Arts' site",
+   "fit": [
+    "couples",
+    "solo"
+   ],
+   "category": "Music",
+   "why": "One of the world's top pianists in a recital of Handel, Schubert and Latin American composers.",
+   "urgency": "Book now",
+   "source": "https://www.washingtonperformingarts.org/event/daniil-trifonov-26/",
+   "image": "https://www.washingtonperformingarts.org/wp-content/uploads/2026/05/26-12-10_Trifonov_01.jpg",
+   "added": "2026-11-27",
+   "lat": 39.031,
+   "lng": -77.105,
+   "verified": "2026-11-27",
+   "removed": "2026-12-17",
+   "reason": "Event passed"
   }
  ]
 }
