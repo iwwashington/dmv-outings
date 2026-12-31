@@ -1171,6 +1171,107 @@
    "verified": "2026-12-17",
    "removed": "2026-12-24",
    "reason": "Event passed"
+  },
+  {
+   "id": "christmas-village-in-baltimore-2026",
+   "title": "Christmas Village in Baltimore",
+   "start": "2026-11-21",
+   "end": "2026-12-27",
+   "time": "Sun–Thu noon–8 p.m.; Fri–Sat noon–9 p.m.; Dec. 24 noon–5 p.m. Closed Mon–Tue except Dec. 21–22, and Dec. 25",
+   "venue": "West Shore Park, Inner Harbor (501 Light St)",
+   "area": "Baltimore, MD",
+   "price": "Free entry; some areas and rides ticketed",
+   "fit": [
+    "friends",
+    "family",
+    "couples"
+   ],
+   "category": "Market",
+   "why": "A German-style Christmas market with dozens of wooden huts, mulled wine, bratwurst and a Ferris wheel on the Inner Harbor.",
+   "urgency": "Safe to wait",
+   "source": "https://www.baltimore-christmas.com/",
+   "image": "https://www.baltimore-christmas.com/fileadmin/files/Baltimore/Social_Card/Christmas_Village_in_Baltimore_Social_Card.jpg",
+   "added": "2026-11-19",
+   "lat": 39.285,
+   "lng": -76.613,
+   "verified": "2026-12-09",
+   "removed": "2026-12-31",
+   "reason": "Event passed"
+  },
+  {
+   "id": "enchant-christmas-dc-2026",
+   "title": "Enchant Christmas DC",
+   "start": "2026-11-27",
+   "end": "2026-12-27",
+   "time": "Evenings",
+   "venue": "Nationals Park (1500 S Capitol St SE)",
+   "area": "Navy Yard, DC",
+   "price": "$32–$40",
+   "fit": [
+    "family",
+    "couples"
+   ],
+   "category": "Holiday",
+   "why": "A giant walk-through light maze on the ballfield, with an ice-skating trail and a holiday village.",
+   "urgency": "Safe to wait",
+   "source": "https://enchantchristmas.com/washington-dc/",
+   "image": "https://www.enchantchristmas.com/wp-content/uploads/2025/12/best-holiday-events-winter-fun-family-friends-groups-lights-enchant-27.webp",
+   "added": "2026-11-12",
+   "lat": 38.873,
+   "lng": -77.007,
+   "verified": "2026-11-26",
+   "removed": "2026-12-31",
+   "reason": "Event passed"
+  },
+  {
+   "id": "a-very-improv-holiday-wit-2026",
+   "title": "A Very Improv Holiday",
+   "start": "2026-12-04",
+   "end": "2026-12-27",
+   "time": "Evenings and Sunday family matinees; see show calendar",
+   "venue": "Studio Theatre (1501 14th St NW)",
+   "area": "Logan Circle, DC",
+   "price": "$20 advance for evenings and ’Twas; under-18 tickets $10 at ’Twas family matinees with a ticketed adult; other Sunday and Saturday 4 p.m. shows $10. Fees extra.",
+   "fit": [
+    "friends",
+    "couples",
+    "family"
+   ],
+   "category": "Theater",
+   "why": "Washington Improv Theater's made-up-on-the-spot holiday shows, plus Sunday matinees for families.",
+   "urgency": "Decide this week",
+   "source": "https://witdc.org/shows/a-very-improv-holiday-2026/",
+   "image": "https://witdc.org/wp-content/uploads/2026/11/namakau-aaron.jpg",
+   "added": "2026-11-27",
+   "lat": 38.91,
+   "lng": -77.032,
+   "verified": "2026-11-27",
+   "removed": "2026-12-31",
+   "reason": "Event passed"
+  },
+  {
+   "id": "washington-ballet-nutcracker-warner-theatre-2026",
+   "title": "The Washington Ballet's The Nutcracker",
+   "start": "2026-11-28",
+   "end": "2026-12-27",
+   "time": "",
+   "venue": "Warner Theatre",
+   "area": "Downtown DC",
+   "price": "Tickets on the Washington Ballet’s site",
+   "fit": [
+    "family",
+    "couples",
+    "friends"
+   ],
+   "category": "Theater",
+   "why": "The Washington Ballet’s holiday production of The Nutcracker at the Warner Theatre.",
+   "urgency": "Safe to wait",
+   "source": "https://www.washingtonballet.org/events/the-nutcracker-2026/",
+   "image": "",
+   "added": "2026-12-10",
+   "verified": "2026-12-09",
+   "removed": "2026-12-31",
+   "reason": "Event passed"
   }
  ]
 }

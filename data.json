@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "events": [
   {
    "id": "meadowlark-winter-walk-of-lights-2026",
@@ -120,30 +120,6 @@
    "verified": "2026-12-24"
   },
   {
-   "id": "christmas-village-in-baltimore-2026",
-   "title": "Christmas Village in Baltimore",
-   "start": "2026-11-21",
-   "end": "2026-12-27",
-   "time": "Sun–Thu noon–8 p.m.; Fri–Sat noon–9 p.m.; Dec. 24 noon–5 p.m. Closed Mon–Tue except Dec. 21–22, and Dec. 25",
-   "venue": "West Shore Park, Inner Harbor (501 Light St)",
-   "area": "Baltimore, MD",
-   "price": "Free entry; some areas and rides ticketed",
-   "fit": [
-    "friends",
-    "family",
-    "couples"
-   ],
-   "category": "Market",
-   "why": "A German-style Christmas market with dozens of wooden huts, mulled wine, bratwurst and a Ferris wheel on the Inner Harbor.",
-   "urgency": "Safe to wait",
-   "source": "https://www.baltimore-christmas.com/",
-   "image": "https://www.baltimore-christmas.com/fileadmin/files/Baltimore/Social_Card/Christmas_Village_in_Baltimore_Social_Card.jpg",
-   "added": "2026-11-19",
-   "lat": 39.285,
-   "lng": -76.613,
-   "verified": "2026-12-09"
-  },
-  {
    "id": "usbg-seasons-greenings-2026",
    "title": "Season's Greenings: National Parks and Historic Places",
    "start": "2026-11-26",
@@ -165,29 +141,6 @@
    "lng": -77.013,
    "image": "https://www.usbg.gov/sites/default/files/2026-10/Model%20train%20show%20-%20Grand%20Canyon%20Depot%2C%20Grand%20Canyon%20National%20Park%20-%20Season%27s%20Greenings_%20National%20Parks%20and%20Historic%20Places%2C%20U.S.%20Botanic%20Garden%20%281%29.jpg",
    "category": "Holiday"
-  },
-  {
-   "id": "enchant-christmas-dc-2026",
-   "title": "Enchant Christmas DC",
-   "start": "2026-11-27",
-   "end": "2026-12-27",
-   "time": "Evenings",
-   "venue": "Nationals Park (1500 S Capitol St SE)",
-   "area": "Navy Yard, DC",
-   "price": "$32–$40",
-   "fit": [
-    "family",
-    "couples"
-   ],
-   "category": "Holiday",
-   "why": "A giant walk-through light maze on the ballfield, with an ice-skating trail and a holiday village.",
-   "urgency": "Safe to wait",
-   "source": "https://enchantchristmas.com/washington-dc/",
-   "image": "https://www.enchantchristmas.com/wp-content/uploads/2025/12/best-holiday-events-winter-fun-family-friends-groups-lights-enchant-27.webp",
-   "added": "2026-11-12",
-   "lat": 38.873,
-   "lng": -77.007,
-   "verified": "2026-11-26"
   },
   {
    "id": "wonderplace-nmah",
@@ -558,30 +511,6 @@
    "verified": "2026-11-27"
   },
   {
-   "id": "a-very-improv-holiday-wit-2026",
-   "title": "A Very Improv Holiday",
-   "start": "2026-12-04",
-   "end": "2026-12-27",
-   "time": "Evenings and Sunday family matinees; see show calendar",
-   "venue": "Studio Theatre (1501 14th St NW)",
-   "area": "Logan Circle, DC",
-   "price": "$20 advance for evenings and ’Twas; under-18 tickets $10 at ’Twas family matinees with a ticketed adult; other Sunday and Saturday 4 p.m. shows $10. Fees extra.",
-   "fit": [
-    "friends",
-    "couples",
-    "family"
-   ],
-   "category": "Theater",
-   "why": "Washington Improv Theater's made-up-on-the-spot holiday shows, plus Sunday matinees for families.",
-   "urgency": "Decide this week",
-   "source": "https://witdc.org/shows/a-very-improv-holiday-2026/",
-   "image": "https://witdc.org/wp-content/uploads/2026/11/namakau-aaron.jpg",
-   "added": "2026-11-27",
-   "lat": 38.91,
-   "lng": -77.032,
-   "verified": "2026-11-27"
-  },
-  {
    "id": "glenstone",
    "title": "Glenstone",
    "start": "2026-11-27",
@@ -735,7 +664,7 @@
    "id": "hillwood-estate",
    "title": "Hillwood Estate, Museum & Gardens",
    "start": "2026-11-27",
-   "time": "Tuesday to Sunday, 10 a.m. to 5 p.m. Dec. 24: 10 a.m.–3 p.m.; closed Dec. 25",
+   "time": "Tuesday to Sunday, 10 a.m. to 5 p.m. Open Jan. 1, 10 a.m. to 5 p.m.",
    "venue": "Hillwood (4155 Linnean Ave NW)",
    "area": "Van Ness, DC",
    "price": "Suggested $20 donation",
@@ -752,7 +681,7 @@
    "added": "2026-11-27",
    "lat": 38.944,
    "lng": -77.054,
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "ongoing": true,
    "recur": "Year-round"
   },
@@ -968,28 +897,6 @@
    "why": "A free light installation in Franklin Park.",
    "urgency": "Safe to wait",
    "source": "https://www.downtowndc.org/events/frosted-at-franklin-park-2026/",
-   "image": "",
-   "added": "2026-12-10",
-   "verified": "2026-12-09"
-  },
-  {
-   "id": "washington-ballet-nutcracker-warner-theatre-2026",
-   "title": "The Washington Ballet's The Nutcracker",
-   "start": "2026-11-28",
-   "end": "2026-12-27",
-   "time": "",
-   "venue": "Warner Theatre",
-   "area": "Downtown DC",
-   "price": "Tickets on the Washington Ballet’s site",
-   "fit": [
-    "family",
-    "couples",
-    "friends"
-   ],
-   "category": "Theater",
-   "why": "The Washington Ballet’s holiday production of The Nutcracker at the Warner Theatre.",
-   "urgency": "Safe to wait",
-   "source": "https://www.washingtonballet.org/events/the-nutcracker-2026/",
    "image": "",
    "added": "2026-12-10",
    "verified": "2026-12-09"
@@ -1335,6 +1242,136 @@
    "verified": "2026-12-24",
    "ongoing": true,
    "recur": "Daily, 10 a.m. to 4 p.m."
+  },
+  {
+   "id": "alexandria-nye-fireworks-2026",
+   "title": "City of Alexandria New Year's Eve Fireworks",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "Early fireworks 8 p.m.; midnight fireworks",
+   "venue": "Waterfront Park (1 Prince St.)",
+   "area": "Alexandria, VA",
+   "price": "Free",
+   "fit": [
+    "family",
+    "friends",
+    "couples"
+   ],
+   "category": "Festival",
+   "why": "The city's free waterfront fireworks, with an early show at 8 p.m. and a midnight show. This is not the ticketed First Night performances.",
+   "urgency": "Decide this week",
+   "source": "https://www.alexandriava.gov/news-citywide/2026-12-28/join-the-city-of-alexandria-for-free-new-years-eve-fireworks",
+   "image": "",
+   "added": "2026-12-31",
+   "verified": "2026-12-31"
+  },
+  {
+   "id": "anacostia-kwanzaa-faith-on-canvas-2027",
+   "title": "Kwanzaa at ACM: Imani, Faith on Canvas",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "time": "Noon to 2 p.m.",
+   "venue": "Anacostia Community Museum (1901 Fort Place SE)",
+   "area": "Anacostia, DC",
+   "price": "Free; registration suggested",
+   "fit": [
+    "family"
+   ],
+   "category": "Holiday",
+   "why": "The last day of the museum's Kwanzaa week: a free hands-on painting workshop for the principle of Imani.",
+   "urgency": "Decide this week",
+   "source": "https://anacostia.si.edu/kwanzaa",
+   "image": "",
+   "added": "2026-12-31",
+   "verified": "2026-12-31"
+  },
+  {
+   "id": "peoples-block-party-wharf-2027",
+   "title": "The People's Block Party at The Wharf",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "time": "1 to 6 p.m.",
+   "venue": "The Wharf (101 District Square)",
+   "area": "Southwest DC",
+   "price": "Free and open to the public",
+   "fit": [
+    "family",
+    "friends",
+    "couples",
+    "solo"
+   ],
+   "category": "Festival",
+   "why": "An inauguration community event with music, performances and activities for all ages.",
+   "urgency": "Decide this week",
+   "source": "https://www.wharfdc.com/upcoming-events/2027-01-02-the-peoples-block-party-at-the-wharf/",
+   "image": "",
+   "added": "2026-12-31",
+   "verified": "2026-12-31"
+  },
+  {
+   "id": "camille-roberts-sounds-like-something-id-do-2027",
+   "title": "Camille Roberts: Sounds Like Something I'd Do",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "time": "7:30 p.m.",
+   "venue": "Silver Spring Black Box Theatre (8641 Colesville Road)",
+   "area": "Silver Spring, MD",
+   "price": "$19.10–$47.64",
+   "fit": [
+    "couples",
+    "friends",
+    "solo"
+   ],
+   "category": "Theater",
+   "why": "A comedy show about AI and human creativity. Ages 16 and up; not a young-child outing.",
+   "urgency": "Decide this week",
+   "source": "https://www.eventbrite.com/e/camille-roberts-sounds-like-something-id-do-tickets-1996240451929",
+   "image": "",
+   "added": "2026-12-31",
+   "verified": "2026-12-31"
+  },
+  {
+   "id": "family-art-adventures-bma-2027-01-16",
+   "title": "Family Art Adventures",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "time": "10 a.m. to noon",
+   "venue": "Baltimore Museum of Art (10 Art Museum Drive)",
+   "area": "Baltimore, MD",
+   "price": "Free; registration encouraged",
+   "fit": [
+    "family"
+   ],
+   "category": "Kids",
+   "why": "A free drop-in program designed for ages 0 to 5 with accompanying adults, with toys, sensory play and educator-led gallery activities.",
+   "urgency": "Safe to wait",
+   "source": "https://artbma.org/event/family-art-adventures-jan-2027/",
+   "image": "",
+   "added": "2026-12-31",
+   "verified": "2026-12-31"
+  },
+  {
+   "id": "st-brigids-dance-festival-takoma-2027",
+   "title": "St. Brigid's Dance Festival",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "time": "10 a.m. to 10 p.m.",
+   "venue": "Takoma Park Community Center",
+   "area": "Takoma Park, MD",
+   "price": "$15–$250 depending on ticket or pass; children's sessions $20; family day pass $250 for 2 adults and 2 kids",
+   "fit": [
+    "family",
+    "friends",
+    "couples",
+    "solo"
+   ],
+   "category": "Festival",
+   "why": "Hands-on Irish dance workshops, crafts, children's activities and an evening concert. The family day pass is not per-person admission.",
+   "urgency": "Safe to wait",
+   "source": "https://www.katespanosirishdance.com/event/st-brigids-dance-festival/",
+   "image": "",
+   "added": "2026-12-31",
+   "verified": "2026-12-31"
   }
  ]
 }
